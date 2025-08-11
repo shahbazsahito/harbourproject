@@ -1,0 +1,114 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E6FFEC; /* light mint green */
+    color: #2B2B00;
+      background-color: #e9ffe5; /* light green background */
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7FF00; /* yellow bar */
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    margin: 1rem;
+  }
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: bold;
+  }
+  .navbar-left .logo {
+    background-color: #2B2B00;
+    color: #F7FF00;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 0.25rem 0.5rem;
+  }
+  .navbar-center {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .navbar-center a {
+    text-decoration: none;
+    color: #2B2B00;
+    font-weight: 500;
+  }
+  .navbar-right a {
+    background-color: #2B2B00;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+
+  /* Hero */
+  .hero {
+    font-weight: 800;
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  .hero p {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 2rem;
+  }
+  .hero .cta {
+    background-color: #2B2B00;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+   .banner {
+    background-color: #0f53c9; /* blue background */
+    border-radius: 15px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    position: relative;
+    overflow: hidden;
+  }
+  .tile {
+    background-color: #222;
+    color: #f5ff3a; /* yellow text */
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+  .rocket {
+    position: absolute;
+    top: 40%;
+    left: -200px;
+    width: 150px;
+    animation: fly 6s linear infinite;
+  }
+  @keyframes fly {
+    0% { transform: translateX(0) rotate(10deg); }
+    100% { transform: translateX(120vw) rotate(10deg); }
+  }
